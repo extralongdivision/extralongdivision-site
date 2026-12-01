@@ -58,9 +58,9 @@ The hardware I bought was:
 
 - An {{< tracked-anchor text="Adafruit Matrix Portal S3" href="https://www.adafruit.com/product/5778" >}}
 
-- 4x {{< tracked-anchor text="64x32 LED[^3] Matrices" href="https://www.adafruit.com/product/2278" >}}
+- 4x {{< tracked-anchor text="64x32 LED Matrices" href="https://www.adafruit.com/product/2278" >}}[^3]
 
-- 2x {{< tracked-anchor text="5V 4A DC[^4] power cables" href="https://www.adafruit.com/product/1466" >}}
+- 2x {{< tracked-anchor text="5V 4A DC power cables" href="https://www.adafruit.com/product/1466" >}}[^4]
 
 - 3x IDC[^5] cables
 
