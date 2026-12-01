@@ -50,7 +50,7 @@ If you're like me, your mood hinges based on the performance of your fantasy foo
 
 ## Hardware
 
-This was the easy part. Mostly because I didn't make my own PCB[^1]. Normally that's the fun part, but, as of writing this, there's only 5 more weeks in the fantasy football season and I want to get this build out while it's still relevant.
+This was the easy part. Mostly because I didn't make my own PCB[^2]. Normally that's the fun part, but, as of writing this, there's only 5 more weeks in the fantasy football season and I want to get this build out while it's still relevant.
 
 All the physical components from this build come from an Adafruit learning guide. They have a couple scoreboard tutorial's {{< tracked-anchor text="for sports" href="https://learn.adafruit.com/led-matrix-sports-scoreboard/overview" >}} and {{< tracked-anchor text="the World Cup" href="https://learn.adafruit.com/led-matrix-fifa-world-cup-scoreboard" >}} ([a tournament I had my qualms with]({{< ref "articles/my-enpoopified-experience-at-fifas-world-cup/" >}})). I figured I could modify these examples for my fantasy team.
 
@@ -58,13 +58,13 @@ The hardware I bought was:
 
 - An {{< tracked-anchor text="Adafruit Matrix Portal S3" href="https://www.adafruit.com/product/5778" >}}
 
-- 4x {{< tracked-anchor text="64x32 LED[^1] Matrices" href="https://www.adafruit.com/product/2278" >}}
+- 4x {{< tracked-anchor text="64x32 LED[^3] Matrices" href="https://www.adafruit.com/product/2278" >}}
 
-- 2x {{< tracked-anchor text="5V 4A DC[^1] power cables" href="https://www.adafruit.com/product/1466" >}}
+- 2x {{< tracked-anchor text="5V 4A DC[^4] power cables" href="https://www.adafruit.com/product/1466" >}}
 
-- 3x IDC[^1] cables
+- 3x IDC[^5] cables
 
-There's a couple 3D[^1] printed brackets that keep the matrices together.
+There's a couple 3D[^6] printed brackets that keep the matrices together.
 
 {{< figure src="https://cdn-learn.adafruit.com/assets/assets/000/124/411/large1024/led_matrices_edited_P1410429.jpg" alt="5 3D-printed brackets on a lavendar mat" >}}
 
@@ -76,15 +76,15 @@ I eventually got the board directly from Adafruit, but I did not appreciate the 
 
 I waited until I had the Matrix Portal board in hand before I started writing software. This actually wasted some precious time. As mentioned in the previous section, the hardware worked perfectly out of the box. Since, the Matrix Portal is very similar to the Qualia board used in my [Dragon Ball radar project]({{< ref "projects/dbz-radar/dbz-radar-overview/" >}}), I could've used that to get a head start on the programming while the fantasy season marched to an end. Lesson learned.
 
-### Deciphering AI[^1] Slop
+### Deciphering AI[^7] Slop
 
 At the top of Adafruit's example is a link to {{< tracked-anchor text="the ChatGPT context" href="https://chat.openai.com/share/2fabba2b-3f17-4ab6-a4d9-58206a3b9916" >}} that birthed the CircuitPython code. I love Adafruit, but [I've made my qualms with AI well known]({{< ref "articles/when-to-use-an-llm/" >}}). The code is not Pythonic, object oriented, nor is it even remotely well encapsulated. Beggars cannot be choosers, but we can be complainers.
 
 ### Image Pre-processing
 
-The first thing I pulled out of the AI slop was preparing LED matrix-ready images. There's 8196 "pixels" in the LED matrix grid, so a image meant for normal HD[^1] screens will not look good. It was my task to port Adafruit's code for my fantasy football teams' logo. I could've done this manually, but doing it programmatically scales better and is more useful for people cloning my project. My leagues are on ESPN so I used the `{{< tracked-anchor text="espn_api" href="https://pypi.org/project/espn-api/" >}}` Python module. If your leagues are on Sleeper, Yahoo Sports, etc. than you'll have to modify the code to your liking.
+The first thing I pulled out of the AI slop was preparing LED matrix-ready images. There's 8196 "pixels" in the LED matrix grid, so a image meant for normal HD[^8] screens will not look good. It was my task to port Adafruit's code for my fantasy football teams' logo. I could've done this manually, but doing it programmatically scales better and is more useful for people cloning my project. My leagues are on ESPN so I used the `{{< tracked-anchor text="espn_api" href="https://pypi.org/project/espn-api/" >}}` Python module. If your leagues are on Sleeper, Yahoo Sports, etc. than you'll have to modify the code to your liking.
 
-The problem with ESPN fantasy is their API[^1] is private and undocumented. People have reverse engineered how to pull information from the APIs, but it's a pain (foreshadowing). I had to follow this guide to know my `SWID` and `espn_s2` tokens in order to authenticate: {{< tracked-anchor text="https://github.com/cwendt94/espn-api/discussions/150#discussioncomment-133615." href="https://github.com/cwendt94/espn-api/discussions/150#discussioncomment-133615" >}}
+The problem with ESPN fantasy is their API[^9] is private and undocumented. People have reverse engineered how to pull information from the APIs, but it's a pain (foreshadowing). I had to follow this guide to know my `SWID` and `espn_s2` tokens in order to authenticate: {{< tracked-anchor text="https://github.com/cwendt94/espn-api/discussions/150#discussioncomment-133615." href="https://github.com/cwendt94/espn-api/discussions/150#discussioncomment-133615" >}}
 
 After bit of coding, I had a script that could securely prep the team logos in an arbitrary number of fantasy leagues.
 
@@ -108,7 +108,7 @@ I spent ALOT of time trying to authenticate API calls. `requests` adds cookies t
 <Response [200]>
 ```
 
-I still was not in the clear yet. Because even after successfully retrieving data, my board promptly ran out of memory when storing the JSON[^1] response.
+I still was not in the clear yet. Because even after successfully retrieving data, my board promptly ran out of memory when storing the JSON[^10] response.
 
 ```bash
 Traceback (most recent call last):
@@ -128,7 +128,7 @@ There was a side effect I should've foreseen though. Pulling data took orders of
 
 ### Hand-written GET requests
 
-The main ESPN endpoint is `https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/<league_id>/`. You can modify the data returned with URL[^1] parameters. I needed `?view=mMatchup`, but `espn_api` queried `?view=mMatchup&view=mTeam&view=mRoster&view=mSettings&view=mStandings`. You'd think reducing the fetched information would speed up parsing the response. It did not. Or at least not less than minutes. 
+The main ESPN endpoint is `https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/<league_id>/`. You can modify the data returned with URL[^11] parameters. I needed `?view=mMatchup`, but `espn_api` queried `?view=mMatchup&view=mTeam&view=mRoster&view=mSettings&view=mStandings`. You'd think reducing the fetched information would speed up parsing the response. It did not. Or at least not less than minutes.
 
 I even tried to increase the the size of the chunks read from 32 bytes to a couple megabytes and that did not make a noticeable difference. There's probably room for more optimization, re: expiring football season I decided to just get things working.
 
@@ -203,7 +203,7 @@ Like I said earlier, the Matrix S3 board is very similar to the Qualia board so 
 
 [photo]
 
-The whole project needs max 48W of power to run. USB-PD can easily accomplish this. The two ICs[^1] on my radar are TUSB320 and STUSB4500. In the mean time I'm going to making video content as long as the fantasy football season is going.
+The whole project needs max 48W of power to run. USB-PD[^12] can easily accomplish this. The two ICs[^13] on my radar are TUSB320 and STUSB4500. In the mean time I'm going to making video content as long as the fantasy football season is going.
 
 {{< eld-byline >}}
 
@@ -212,3 +212,29 @@ The whole project needs max 48W of power to run. USB-PD can easily accomplish th
 {{< series-itemization >}}
 
 [Why are there footnotes?]({{< ref-jargon-url >}})
+
+[^1]: United States dollar
+
+[^2]: printed circuit board
+
+[^3]: light emitting diode
+
+[^4]: direct current
+
+[^5]: insulation displacement contact
+
+[^6]: three dimensional
+
+[^7]: artificial intelligence
+
+[^8]: high definition
+
+[^9]: application programming interface
+
+[^10]: javascript object notation
+
+[^11]: universal resource locator
+
+[^12]: unviversal serial bus - power delivery
+
+[^13]: integrated circuits
