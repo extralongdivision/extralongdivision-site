@@ -1,6 +1,6 @@
 ---
-date: '2026-11-30 22:59:40 +0000 UTC'
-draft: true
+date: '2026-12-14 17:00:40 +0000 UTC'
+draft: false
 title: 'Fantasy Football Ticker: Devlog 1'
 #
 # EDIT THESE

@@ -51,7 +51,7 @@ params:
     imageHeight: 128 # custom size
     buttons:
     - name: Fantasy Footaball Ticker
-      url: projects/ff-ticker/ff-ticker-short-form-video-1/  # FIXME WET canonicalURL
+      url: projects/ff-ticker/ff-ticker-devlog-1/  # FIXME WET canonicalURL
     - name: Subscribe via RSS
       url: "https://cloud.umami.is/q/OqNJhRxBC" # FIXME WET archive RSS parameter
 
