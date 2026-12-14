@@ -31,8 +31,8 @@ ShowWordCount: false
 ShowRssButtonInSectionTermList: true
 UseHugoToc: false
 cover:
-   image: "<image path/url>" # image path/url
-   alt: "I forgot to add a cover image" # alt text
+   image: "images/cover.webp" # image path/url
+   alt: "Week 9 scoreboard matchup on a counter" # alt text
 #    caption: "<text>" # display caption under cover
    relative: true # when using page bundles set this to true
 #    hidden: true # only hide on current single page
@@ -82,7 +82,7 @@ At the top of Adafruit's example is a link to {{< tracked-anchor text="the ChatG
 
 ### Image Pre-processing
 
-The first thing I pulled out of the AI slop was preparing LED matrix-ready images. There's 8196 "pixels" in the LED matrix grid, so a image meant for normal HD[^8] screens will not look good. It was my task to port Adafruit's code for my fantasy football teams' logo. I could've done this manually, but doing it programmatically scales better and is more useful for people cloning my project. My leagues are on ESPN so I used the `{{< tracked-anchor text="espn_api" href="https://pypi.org/project/espn-api/" >}}` Python module. If your leagues are on Sleeper, Yahoo Sports, etc. than you'll have to modify the code to your liking.
+The first thing I pulled out of the AI slop was preparing LED matrix-ready images. There's 8196 "pixels" in the LED matrix grid, so an image meant for normal HD[^8] screens will not look good. It was my task to port Adafruit's code for my fantasy football teams' logo. I could've done this manually, but doing it programmatically scales better and is more useful for people cloning my project. My leagues are on ESPN so I used the `{{< tracked-anchor text="espn_api" href="https://pypi.org/project/espn-api/" >}}` Python module. If your leagues are on Sleeper, Yahoo Sports, etc. than you'll have to modify the code to your liking.
 
 The problem with ESPN fantasy is their API[^9] is private and undocumented. People have reverse engineered how to pull information from the APIs, but it's a pain (foreshadowing). I had to follow this guide to know my `SWID` and `espn_s2` tokens in order to authenticate: {{< tracked-anchor text="https://github.com/cwendt94/espn-api/discussions/150#discussioncomment-133615." href="https://github.com/cwendt94/espn-api/discussions/150#discussioncomment-133615" >}}
 
@@ -197,11 +197,11 @@ This inconsistent schema made parsing real-time information very difficult. The 
 
 ## Next Steps
 
-Normally, I'd made a custom PCB for this board, but the fantasy season will be over by then. I'll honestly probably won't get to it until next football season.
+Normally, I'd make a custom PCB for this board, but the fantasy season will be over by then. I probably won't get to it until next football season.
 
-Like I said earlier, the Matrix S3 board is very similar to the Qualia board so that part of the design is already down. The biggest design lift will be in the power distribution network. Right now, I need three power cables for the whole project.
+Like I said earlier, the Matrix S3 board is very similar to the Qualia board so that part of the design is already done. The biggest design lift will be in the power distribution network. Right now, I need three power cables for the whole project.
 
-[photo]
+{{< figure src="images/chargers.webp" alt="USBC cable and two barrel jack chargers" >}}
 
 The whole project needs max 48W of power to run. USB-PD[^12] can easily accomplish this. The two ICs[^13] on my radar are TUSB320 and STUSB4500. In the mean time I'm going to making video content as long as the fantasy football season is going.
 
