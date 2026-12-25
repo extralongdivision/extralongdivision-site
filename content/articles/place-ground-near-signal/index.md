@@ -69,7 +69,7 @@ Signal integrity enthusiasts might be asking, "Why in the world would you attach
 
 At low frequencies we cam assume that. The impedance mismatch between different ground points is negligible near 0 Hz. But the display clock frequency is 38 MHz. At these frequencies, _reactance_ is the dominant term when calculating impedance.
 
-You can intuit this phenomenom by visualizing the current loops. Below is the return path for when the ground clip is attached to a mounting hole.
+You can intuit this phenomenom by visualizing the current loops. Below is the return path when the ground clip is attached to a mounting hole.
 
 {{< figure src="images/bad-path.webp" alt="red arrows showing return path of oscilliscope probe" >}}
 
