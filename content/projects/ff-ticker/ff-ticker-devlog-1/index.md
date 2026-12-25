@@ -12,6 +12,7 @@ series: ['Fantasy Football Ticker']
 # URL is based off the filename
 canonicalURL: 'https://extralongdivision.com/projects/ff-ticker/ff-ticker-devlog-1/'
 # author: ["Me", "You"] # multiple authors
+weight: 1
 
 #
 # Optional
