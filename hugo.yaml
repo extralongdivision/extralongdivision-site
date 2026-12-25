@@ -49,80 +49,13 @@ params:
     imageTitle: "I have a computer!" # optional
     imageWidth: 128 # custom size
     imageHeight: 128 # custom size
-    # buttons:
-    # - name: Fantasy Footaball Ticker
-    #   url: projects/ff-ticker/ff-ticker-short-form-video-1/  # FIXME WET canonicalURL
-    # - name: Subscribe via RSS
-    #   url: "https://cloud.umami.is/q/OqNJhRxBC" # FIXME WET archive RSS parameter
 
   homeInfoParams:
     title: "I make things. Sometimes they work."
-    content: "I share whether they do or don't here first, then on [all my social media links.](https://extralongdivision.com/links/)"
+    content: "I share whether they do or don't here first, then on [all my social media links.](links/)"
 
 
   socialIcons: # optional
-    # - name: "codeberg"
-    #   url: "https://codeberg.org/extralongdivision/"
-    # - name: "github"
-    #   url: "https://github.com/extralongdivision/"
-    # - name: "gitlab"
-    #   url: "https://gitlab.com/extralongdivision/"
-    # - name: "peertube"
-    #   url: "https://video.hardlimit.com/c/xld_shop/videos/"
-    # - name: "youtube"
-    #   url: "https://www.youtube.com/@extralongdivision/"
-    # - name: "tiktok"
-    #   url: "https://tiktok.com/@extralongdivision/"
-    # - name: "instagram"
-    #   url: "https://www.instagram.com/xldivision/"
-    # - name: "facebook"
-    #   url: "https://www.facebook.com/people/extralongdivision/61595460283564/"
-    # - name: "mastodon"
-    #   url: "https://mstdn.party/@extralongdivision/"
-    # - name: "bluesky"
-    #   url: "https://bsky.app/profile/extralongdivision.bsky.social/"
-    # - name: "x"
-    #   url: "https://x.com/XL_division/"
-    # - name: "threads"
-    #   url: "https://www.threads.com/@xldivision/"
-    # - name: "lemmy"
-    #   url: "https://lemmy.today/u/extralongdivision/"
-    # - name: "reddit"
-    #   url: "https://www.reddit.com/user/XLdivision/"
-    # - name: "substack"
-    #   url: "https://substack.com/@extralongdivision/"
-    # - name: "dev"
-    #   url: "https://dev.to/extralongdivision/"
-    # - name: "medium"
-    #   url: "https://medium.com/@extralongdivision"
-    # - name: "ycombinator"
-    #   url: "https://news.ycombinator.com/user?id=extralongdivisi"  # no trailing slash because it 404s
-    # - name: "hackaday"
-    #   url: "https://hackaday.io/extralongdivision/"
-    # - name: "hackster"
-    #   url: "https://www.hackster.io/extralongdivision/"
-    # - name: "adafruit"
-    #   url: "https://adafruit-playground.com/u/extralongdivision/"
-    # - name: "makerio"
-    #   url: "https://www.digikey.com/en/maker/profiles/df3ddcebf1274e2cafc4454c381b2362/"
-    # - name: "instructables"
-    #   url: "https://www.instructables.com/member/extralongdivision/"
-    # - name: "makerpro"
-    #   url: "https://maker.pro/profile/extralongdivision/"
-    # - name: "thingiverse"
-    #   url: "https://www.thingiverse.com/extralongdivision/"
-    # - name: "printables"
-    #   url: "https://www.printables.com/@extralongdiv_5528419/"
-    # - name: "cults3d"
-    #   url: "https://cults3d.com/en/users/extralongdivision/"
-    # - name: "grabcad"
-    #   url: "https://grabcad.com/extra.long.division-1/"
-    # - name: "makerworld"
-    #   url: "https://makerworld.com/en/@XLdivision/"
-    # - name: "matrix"
-    #   url: "https://matrix.to/#/@extralongdivision:matrix.org/"
-    # - name: "discord"
-    #   url: "https://discord.com/users/@extralongdivision/"
     - name: "rss"
       url: "rss/"
     - name: "email"
@@ -220,7 +153,7 @@ params:
   archive_rss_url: "https://cloud.umami.is/q/OqNJhRxBC" # FIXME WET RSS button
   articles_rss_url: "https://cloud.umami.is/q/duDxrD0pM"
   projects_rss_url: "https://cloud.umami.is/q/4vO3PdsPN"
-  links_url: "https://extralongdivision.com/id/"
+  links_url: "https://extralongdivision.com/links/"
 
 menu:
   main:
@@ -236,11 +169,7 @@ menu:
       name: Archive
       url: archive/
       weight: 3
-    # - identifier: RSS
-    #   name: RSS
-    #   url: rss/
-    #   weight: 4
     - identifier: search
       name: Search
       url: search/
-      weight: 5
+      weight: 4
