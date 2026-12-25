@@ -52,7 +52,7 @@ params:
 
   homeInfoParams:
     title: "I make things. Sometimes they work."
-    content: "I share whether they do or don't here first, then on [all my social media links.](links/)"
+    content: "I share whether they do or don't here first, then on [all my social media links.](/links/)"
 
   socialIcons: # optional
     - name: "rss"
@@ -152,7 +152,7 @@ params:
   archive_rss_url: "https://cloud.umami.is/q/OqNJhRxBC" # FIXME WET RSS button
   articles_rss_url: "https://cloud.umami.is/q/duDxrD0pM"
   projects_rss_url: "https://cloud.umami.is/q/4vO3PdsPN"
-  links_url: "https://extralongdivision.com/links/"
+  links_url: "/links/"
 
 menu:
   main:
