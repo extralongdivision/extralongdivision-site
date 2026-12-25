@@ -6,7 +6,7 @@
 {{- $nameLower := $name | lower }}
 {{- $series := index .Site.Taxonomies.series $nameLower }}
 <ol reversed class="post-content md-content">
-  {{- range $series.Pages }}
+  {{- range $series.Pages.ByDate.Reverse }}
   <li>
     <a href="{{.Permalink}}">{{.LinkTitle}}</a>,&#32; {{ .Date | time.Format
     (default ":date_long" .Site.Params.DateFormat) }}
