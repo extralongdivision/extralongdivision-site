@@ -3,6 +3,7 @@ import argparse
 import os
 import re
 import shutil
+import sys
 
 from markdown2 import markdown_path
 from markdownify import markdownify as md
@@ -146,6 +147,10 @@ class Crosspost:
         self._canonical_domain = "extralongdivision.com/"
 
         self._input_filepath = args.input_filepath
+        if not self._input_filepath:
+            print("Provide input file with -i or --input-filepath")
+            sys.exit()
+
         self._slug = self._get_slug()
         self._output_filepath = self._md_filepath(self._input_filepath)
 

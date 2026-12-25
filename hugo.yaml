@@ -54,7 +54,6 @@ params:
     title: "I make things. Sometimes they work."
     content: "I share whether they do or don't here first, then on [all my social media links.](links/)"
 
-
   socialIcons: # optional
     - name: "rss"
       url: "rss/"
@@ -81,7 +80,7 @@ params:
     - name: "tiktok"
       url: "https://tiktok.com/@extralongdivision/"
     - name: "instagram"
-      url: "https://www.instagram.com/xldivision/"
+      url: "https://www.instagram.com/xtralongdivision/"
     - name: "facebook"
       url: "https://www.facebook.com/people/extralongdivision/61595460283564/"
     - name: "mastodon"
@@ -91,7 +90,7 @@ params:
     - name: "x"
       url: "https://x.com/XL_division/"
     - name: "threads"
-      url: "https://www.threads.com/@xldivision/"
+      url: "https://www.threads.com/@xtralongdivision/"
     - name: "lemmy"
       url: "https://lemmy.today/u/extralongdivision/"
     - name: "reddit"
