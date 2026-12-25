@@ -2,5 +2,5 @@
 //www.extralongdivision.com/* https://extralongdivision.com/:splat 301!
 
 # "linktree" redirect
-/id https://extralongdivision.com/ 302
-/id/ https://extralongdivision.com/ 302
+/id https://extralongdivision.com/links 301
+/id/ https://extralongdivision.com/links/ 301
