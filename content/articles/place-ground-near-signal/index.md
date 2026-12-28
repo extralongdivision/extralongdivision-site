@@ -1,6 +1,6 @@
 ---
-date: '2026-12-01 18:58:45 +0000 UTC'
-draft: true
+date: '2026-12-28 16:00:45 +0000 UTC'
+draft: false
 title: 'Place Ground Near Signal'
 #
 # EDIT THESE
@@ -11,6 +11,7 @@ tags: ['signal-integrity', 'return-path']
 # URL is based off the filename
 canonicalURL: 'https://extralongdivision.com/articles/place-ground-near-signal/'
 # author: ["Me", "You"] # multiple authors
+weight: 2
 
 #
 # Optional
@@ -43,7 +44,7 @@ UseHugoToc: false
 
 {{< written-by-a-human >}}
 
-You've probably heard advice to keep your return paths short. A textbook will say large current loops emit RF[^1]. That's true, but here's a real world consequence I ran into first hand while working on my [Dragon Ball Radar project's display]({{< ref "projects/dbz-radar/dbz-radar-devlog-1/#display" >}}).
+You've probably heard advice to keep your return paths short. A textbook will say large current loops emit RF[^1]. That's true, but here's a real world consequence I ran into first hand while working on my [Dragon Ball Radar's display]({{< ref "projects/dbz-radar/dbz-radar-devlog-1/#display" >}}).
 
 Said display didn't work at first. Ultimately the problem was an incorrectly programmed I2C[^2] address. But the following oscilloscope trace made me think otherwise.
 
@@ -73,7 +74,7 @@ You can intuit this phenomenom by visualizing the current loops. Below is the re
 
 {{< figure src="images/bad-path.webp" alt="red arrows showing return path of oscilliscope probe" >}}
 
-Notice how the return current has to traverse across the PCB to return to the ESP32. Compare that to the path when the clip touchs the ESP32 shield.
+Notice how the return current has to traverse across the PCB to return to the ESP32. Compare that to the path when the clip touches the ESP32 shield.
 
 {{< figure src="images/good-path.webp" alt="red arrows showing return path of oscilliscope probe" >}}
 
