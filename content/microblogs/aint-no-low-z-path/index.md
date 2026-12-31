@@ -50,7 +50,7 @@ Enjoy the meme. Explanation below the video.
 An inductor is a passive element that impedes changes to electrical current. It does so by generating a magnetic field which in turn induces a negative potential relative to the external changing electrical current. This is also known as “back EMF” or back electro-motive-force. In the case of direct current, DC, the magnetic field (and thus back-EMF) produced by the inductor eventually collapses once the potential of the DC voltage source stabilizes. However, alternating current, AC, is constantly changing thus an inductor continuously produces back EMF and thus blocks AC voltage sources.
 
 “Impedance” describes a system’s ability to resist the flow of electricity. An equation to represent an inductor’s impedance is ℤ=2πfL where,
-- ℤ is impedance
+- ℤ is impedance  
 - f is frequency of the electrical signal 
 - L is the inductance of the inductors 
 
