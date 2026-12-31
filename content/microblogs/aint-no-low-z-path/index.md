@@ -34,7 +34,7 @@ cover:
    alt: "Cutout of a man sitting in the driver seat of a pickup truck above an inductor symbol" # alt text
 #    caption: "<text>" # display caption under cover
    relative: true # when using page bundles set this to true
-   hidden: true # only hide on current single page
+#   hidden: true # only hide on current single page
 # editPost:
 #    URL: "https://github.com/<path_to_repo>/content"
 #    Text: "Suggest Changes" # edit text
