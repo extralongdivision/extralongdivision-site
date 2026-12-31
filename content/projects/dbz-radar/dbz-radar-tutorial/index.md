@@ -32,7 +32,7 @@ ShowRssButtonInSectionTermList: true
 UseHugoToc: false
 cover:
    image: "images/dbz-radar-xray.webp" # image path/url
-   alt: "An image split diagnally, the to left is a Dragon Ball Radar in someone's hand and the bottom right is a PCB inside a 3D printed enclosure"
+   alt: "An image split diagonally, the to left is a Dragon Ball Radar in someone's hand and the bottom right is a PCB inside a 3D printed enclosure"
 #    caption: "<text>" # display caption under cover
    relative: true # when using page bundles set this to true
 #    hidden: true # only hide on current single page
