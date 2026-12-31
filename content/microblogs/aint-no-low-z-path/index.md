@@ -34,7 +34,7 @@ cover:
    alt: "Cutout of a man sitting in the driver seat of a pickup truck above an inductor symbol" # alt text
 #    caption: "<text>" # display caption under cover
    relative: true # when using page bundles set this to true
-#    hidden: true # only hide on current single page
+   hidden: true # only hide on current single page
 # editPost:
 #    URL: "https://github.com/<path_to_repo>/content"
 #    Text: "Suggest Changes" # edit text
@@ -43,14 +43,14 @@ cover:
 
 {{< written-by-a-human >}}
 
-Enjoy the meme. Explaination below the video.
+Enjoy the meme. Explanation below the video.
 
 {{< video-js src="https://cdn.extralongdivision.com/microblogs/aint-no-low-z-path/media/master.mp4" >}}
 
 An inductor is a passive element that impedes changes to electrical current. It does so by generating a magnetic field which in turn induces a negative potential relative to the external changing electrical current. This is also known as “back EMF” or back electro-motive-force. In the case of direct current, DC, the magnetic field (and thus back-EMF) produced by the inductor eventually collapses once the potential of the DC voltage source stabilizes. However, alternating current, AC, is constantly changing thus an inductor continuously produces back EMF and thus blocks AC voltage sources.
 
 “Impedance” describes a system’s ability to resist the flow of electricity. An equation to represent an inductor’s impedance is ℤ=2πfL where,
-- ℤ is impedence 
+- ℤ is impedance
 - f is frequency of the electrical signal 
 - L is the inductance of the inductors 
 
