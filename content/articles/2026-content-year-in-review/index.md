@@ -1,6 +1,6 @@
 ---
-date: '2026-12-30 23:22:23 +0000 UTC'
-draft: true
+date: '2027-01-01 08:22:23 +0000 UTC'
+draft: false
 title: '2026 Content Year in Review'
 #
 # EDIT THESE
