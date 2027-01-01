@@ -11,7 +11,6 @@ tags: ['signal-integrity', 'return-path']
 # URL is based off the filename
 canonicalURL: 'https://extralongdivision.com/articles/place-ground-near-signal/'
 # author: ["Me", "You"] # multiple authors
-weight: 2
 
 #
 # Optional
